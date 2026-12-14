@@ -1,0 +1,6 @@
+{
+  "name": "Luz de la Palabra",
+  "description": "Aplicación católica de lectura bíblica, audio en español, estribillo diario y juegos sobre la Palabra.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
